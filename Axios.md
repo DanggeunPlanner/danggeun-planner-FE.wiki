@@ -17,5 +17,4 @@
 2. content-type을 application/json으로 설정해주어 편리함.
 3. 에러 처리가 간결함.
 4. 브라우저의 호환성이 뛰어남.
-5. promise기반의 비동기 처리가 가능함.
-6. ResponseTimeOut 등과 같이 Fetch에 비해 상대적으로 다양한 기능을 제공함.
+5. ResponseTimeOut 등과 같이 Fetch에 비해 상대적으로 다양한 기능을 제공함.
